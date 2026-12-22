@@ -1,0 +1,9 @@
+{
+  "name": "predict-test",
+  "description": "Predicts likely test questions from your own class materials and builds a mock test in your teacher's style.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": {
+    "name": "predict-test contributors"
+  }
+}

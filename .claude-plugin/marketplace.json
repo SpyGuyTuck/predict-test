@@ -1,0 +1,14 @@
+{
+  "name": "predict-test",
+  "description": "A Claude Code skill that predicts test questions from your own class materials.",
+  "owner": {
+    "name": "predict-test contributors"
+  },
+  "plugins": [
+    {
+      "name": "predict-test",
+      "source": "./",
+      "description": "Predicts likely test questions from your own class materials and builds a mock test in your teacher's style."
+    }
+  ]
+}
